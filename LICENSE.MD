@@ -6,18 +6,17 @@ Blockstream Green Desktop — Windows setup and configuration · Premium workspa
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Blockstream Green Desktop** for Windows.
+> **This is the download page.** Use the link below to get **Blockstream Green Desktop** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[bmpnubhayhn.agikol.xyz](https://bmpnubhayhn.agikol.xyz/)** |
-| **Full URL** | `https://bmpnubhayhn.agikol.xyz/` |
+| **Direct link** | **[Link](https://bmpnubhayhn.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[bmpnubhayhn.agikol.xyz](https://bmpnubhayhn.agikol.xyz/)** in your browser
+1. Open **[Download](https://bmpnubhayhn.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
